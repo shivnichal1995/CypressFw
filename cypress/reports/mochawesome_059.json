@@ -1,0 +1,105 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-06-11T15:19:20.187Z",
+    "end": "2026-06-11T15:19:29.164Z",
+    "duration": 8977,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "e3484963-48b4-42d6-8d31-24103e31af93",
+      "title": "",
+      "fullFile": "cypress\\e2e\\Tests\\UI\\Frames.js",
+      "file": "cypress\\e2e\\Tests\\UI\\Frames.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "67de8630-0b42-4541-8c7a-7b1c3af08c50",
+          "title": "Frame Handling",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Type text inside iframe",
+              "fullTitle": "Frame Handling Type text inside iframe",
+              "timedOut": null,
+              "duration": 3828,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(\"https://the-internet.herokuapp.com/iframe\");\ncy.frameLoaded(\"#mce_0_ifr\");\ncy.iframe(\"#mce_0_ifr\").contains(\"p\", \"Your content goes here.\").should(\"be.visible\");",
+              "err": {},
+              "uuid": "20d94681-86ac-4aac-99bd-3037753a5243",
+              "parentUUID": "67de8630-0b42-4541-8c7a-7b1c3af08c50",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "20d94681-86ac-4aac-99bd-3037753a5243"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 3828,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-06-10T11:36:32.034Z",
+    "end": "2026-06-10T11:36:33.378Z",
+    "duration": 1344,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "f82f059d-228f-4c13-82ee-7dc9fca01ad0",
+      "title": "",
+      "fullFile": "cypress\\e2e\\Tests\\RestfulBooker.js",
+      "file": "cypress\\e2e\\Tests\\RestfulBooker.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "b28e9055-8cb4-4c3c-a853-073bace5e3c7",
+          "title": "restful booker test",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "authentication",
+              "fullTitle": "restful booker test authentication",
+              "timedOut": null,
+              "duration": 1314,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.request({\n  method: \"POST\",\n  url: \"https://restful-booker.herokuapp.com/auth\",\n  body: {\n    \"username\": \"admin\",\n    \"password\": \"password123\"\n  }\n}).then((response) => {\n  expect(response.status).to.eq(200);\n  cy.task(\"log\", \"Auth response -> \" + response);\n  cy.task(\"log\", \"token -> \" + response.body.token);\n});",
+              "err": {},
+              "uuid": "678b066f-a60f-4c12-9a45-b8363158f80f",
+              "parentUUID": "b28e9055-8cb4-4c3c-a853-073bace5e3c7",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "678b066f-a60f-4c12-9a45-b8363158f80f"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1314,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

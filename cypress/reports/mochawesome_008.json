@@ -1,0 +1,105 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-06-10T11:27:46.478Z",
+    "end": "2026-06-10T11:27:47.563Z",
+    "duration": 1085,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "f5fb3b55-3377-4597-9501-62eab5ebf53b",
+      "title": "",
+      "fullFile": "cypress\\e2e\\Tests\\APItest1.js",
+      "file": "cypress\\e2e\\Tests\\APItest1.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "2d3051de-2374-4d6a-9922-739a18e55c9b",
+          "title": "API test",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "create user",
+              "fullTitle": "API test create user",
+              "timedOut": null,
+              "duration": 1024,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.request({\n  method: \"GET\",\n  url: \"https://rahulshettyacademy.com/Library/GetBook.php?AuthorName=shetty\"\n}).then((response) => {\n  expect(response.status).to.eq(200);\n  cy.task(\"log\", response.body);\n  console.log(\"response -> \", response);\n});",
+              "err": {},
+              "uuid": "985123ec-1df3-4a86-b218-ecc19732af57",
+              "parentUUID": "2d3051de-2374-4d6a-9922-739a18e55c9b",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "985123ec-1df3-4a86-b218-ecc19732af57"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 1024,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

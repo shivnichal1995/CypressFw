@@ -1,0 +1,105 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-06-10T13:39:07.200Z",
+    "end": "2026-06-10T13:39:16.823Z",
+    "duration": 9623,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "ac9e601b-d19f-4fe8-ae77-9651d62f9bde",
+      "title": "",
+      "fullFile": "cypress\\e2e\\Tests\\MockResponseIntercept.js",
+      "file": "cypress\\e2e\\Tests\\MockResponseIntercept.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "078bda0b-ed2b-4afd-855b-96cbbfa7746f",
+          "title": "mock api test",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "intercept test1",
+              "fullTitle": "mock api test intercept test1",
+              "timedOut": null,
+              "duration": 5680,
+              "state": "passed",
+              "speed": "medium",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.intercept(\n  {\n    method: \"GET\",\n    url: \"https://rahulshettyacademy.com/Library/GetBook.php?AuthorName=shetty\"\n  },\n  {\n    statusCode: 200,\n    body: [\n      {\n        \"book_name\": \"Rest Assured\",\n        \"isbn\": \"RSU\",\n        \"aisle\": \"2301\"\n      }\n    ]\n  }\n).as(\"bookingretrivals\");\ncy.visit(\"https://rahulshettyacademy.com/angularAppdemo/\");\ncy.get('button[class=\"btn btn-primary\"]').click();\ncy.wait(\"@bookingretrivals\");\ncy.wait(5e3);",
+              "err": {},
+              "uuid": "56c35ee4-943f-4266-b582-9770e8f4b593",
+              "parentUUID": "078bda0b-ed2b-4afd-855b-96cbbfa7746f",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "56c35ee4-943f-4266-b582-9770e8f4b593"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 5680,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

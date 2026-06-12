@@ -1,0 +1,14 @@
+Get started with cypress project =============================================================
+1. initiate node project -> npm init -y
+2. install cypress -> npm install cypress --save-dev
+3. open cypress first run -> npx cypress open
+
+npm run test   // open UI mode
+npm run run    // headless execution
+
+# Cypress dashboard
+npx cypress run --record --key 32789fb8-607a-40ee-bfe6-b41925ce180f
+access dashboard -> https://cloud.cypress.io/projects/mdfcfj/analytics/runs-over-time
+
+# install bdd cucumber
+npm install @badeball/cypress-cucumber-preprocessor --save-dev

@@ -1,0 +1,109 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-06-11T14:36:58.564Z",
+    "end": "2026-06-11T14:37:07.663Z",
+    "duration": 9099,
+    "testsRegistered": 1,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "9e31a794-bbe3-4c11-9853-a9fe204b4f74",
+      "title": "",
+      "fullFile": "cypress\\e2e\\Tests\\UI\\HandleWindowsTabs.js",
+      "file": "cypress\\e2e\\Tests\\UI\\HandleWindowsTabs.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "24888ae6-ced7-4fcd-9c17-c73b1d78e4b6",
+          "title": "handle multiple wondows",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "handle single window tab",
+              "fullTitle": "handle multiple wondows handle single window tab",
+              "timedOut": null,
+              "duration": 812,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(\"https://the-internet.herokuapp.com/windows\");\ncy.get('a[@href=\"/windows/new\"]').invoke(\"attr\", \"href\").then((url) => {\n  cy.visit(url);\n});\ncy.wait(5e3);",
+              "err": {
+                "message": "Error: Syntax error, unrecognized expression: a[@href=\"/windows/new\"]",
+                "estack": "Error: Syntax error, unrecognized expression: a[@href=\"/windows/new\"]\n    at find.error (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:8298:8)\n    at tokenize (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:8964:8)\n    at select (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:9423:20)\n    at jQuery.find (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:7734:9)\n    at jQuery.fn.init.find (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:9633:11)\n    at new jQuery.fn.init (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:9748:40)\n    at Object.query (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:17942:10)\n    at $Cy.$$ (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:148475:57)\n    at <unknown> (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:135687:18)\n    at Object.subjectFn (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:152370:16)\n    at $Cy.verifyUpcomingAssertions (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:151635:31)\n    at onRetry (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:152361:15)\n    at retryQuery (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:152374:10)\n    at <unknown> (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:152527:17)\n    at tryCatcher (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromiseCtx (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:1583:10)\n    at _drainQueueStep (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:2381:12)\n    at _drainQueue (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:2370:9)\n    at Async._drainQueues (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:2386:5)\n    at Async.drainQueues (https://the-internet.herokuapp.com/__cypress/runner/cypress_runner.js:2256:14)",
+                "diff": null
+              },
+              "uuid": "3295fc19-c686-4e5e-b56a-74ed8f465dd5",
+              "parentUUID": "24888ae6-ced7-4fcd-9c17-c73b1d78e4b6",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "3295fc19-c686-4e5e-b56a-74ed8f465dd5"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 812,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-06-11T15:15:26.463Z",
+    "end": "2026-06-11T15:15:44.843Z",
+    "duration": 18380,
+    "testsRegistered": 1,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "e85bb863-eadf-48c3-a0f3-eb435217e5d4",
+      "title": "",
+      "fullFile": "cypress\\e2e\\Tests\\UI\\Frames.js",
+      "file": "cypress\\e2e\\Tests\\UI\\Frames.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "d4edc63b-c33e-4ea7-b547-f274e1154d41",
+          "title": "Frame Handling",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Type text inside iframe",
+              "fullTitle": "Frame Handling Type text inside iframe",
+              "timedOut": null,
+              "duration": 14179,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(\"https://the-internet.herokuapp.com/iframe\");\ncy.frameLoaded(\"#mce_0_ifr\");\ncy.iframe(\"#mce_0_ifr\").find(\"#tinymce\").should(\"be.visible\");",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 10000ms: Expected to find element: `#tinymce`, but never found it. Queried from:\n\n              > <body#tinymce.mce-content-body.mce-content-readonly>",
+                "estack": "AssertionError: Timed out retrying after 10000ms: Expected to find element: `#tinymce`, but never found it. Queried from:\n\n              > <body#tinymce.mce-content-body.mce-content-readonly>\n    at Context.eval (https://the-internet.herokuapp.com/__cypress/tests?p=cypress\\e2e\\Tests\\UI\\Frames.js:7:48)",
+                "diff": null
+              },
+              "uuid": "fca8ffc3-e7e1-4944-83da-a7203f492512",
+              "parentUUID": "d4edc63b-c33e-4ea7-b547-f274e1154d41",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "fca8ffc3-e7e1-4944-83da-a7203f492512"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 14179,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

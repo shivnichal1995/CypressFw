@@ -1,0 +1,109 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-06-10T11:41:29.186Z",
+    "end": "2026-06-10T11:41:32.664Z",
+    "duration": 3478,
+    "testsRegistered": 1,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "d697d713-bf38-4051-9727-bcae0ce99741",
+      "title": "",
+      "fullFile": "cypress\\e2e\\Tests\\RestfulBooker.js",
+      "file": "cypress\\e2e\\Tests\\RestfulBooker.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "0e8270c5-5176-4494-9dab-37b31a668d58",
+          "title": "restful booker test",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "create booking",
+              "fullTitle": "restful booker test create booking",
+              "timedOut": null,
+              "duration": 506,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.request({\n  method: \"POST\",\n  url: \"https://restful-booker.herokuapp.com/booking\",\n  headers: {\n    Cookie: `token=${token}`,\n    ContentType: \"application/json\"\n  },\n  body: {\n    firstname: \"John\",\n    lastname: \"Doe\",\n    totalprice: 100,\n    depositpaid: true,\n    bookingdates: {\n      checkin: \"2026-06-10\",\n      checkout: \"2026-06-15\"\n    },\n    additionalneeds: \"Breakfast\"\n  }\n}).then((response) => {\n  expect(response.status).to.eq(200);\n  cy.task(\"logBooking id -> \" + response.body.bookingid);\n});",
+              "err": {
+                "message": "CypressError: `cy.task('logBooking id -> 691')` failed with the following error:\n\nThe task 'logBooking id -> 691' was not handled in the setupNodeEvents method. The following tasks are registered: cypress-cucumber-preprocessor:spec-envelopes, cypress-cucumber-preprocessor:test-case-started, cypress-cucumber-preprocessor:test-step-started, cypress-cucumber-preprocessor:test-step-finished, cypress-cucumber-preprocessor:test-run-hook-started, cypress-cucumber-preprocessor:test-run-hook-finished, cypress-cucumber-preprocessor:test-case-finished, cypress-cucumber-preprocessor:create-string-attachment, cypress-cucumber-preprocessor:frontend-tracking-error, cypress-cucumber-preprocessor:suggestion, log\n\nFix this in your setupNodeEvents method here:\nC:\\Users\\shivprasad\\OneDrive\\Desktop\\Notes\\Cypress\\CypressFramework\\cypress.config.js\n\nhttps://on.cypress.io/api/task",
+                "estack": "CypressError: `cy.task('logBooking id -> 691')` failed with the following error:\n\nThe task 'logBooking id -> 691' was not handled in the setupNodeEvents method. The following tasks are registered: cypress-cucumber-preprocessor:spec-envelopes, cypress-cucumber-preprocessor:test-case-started, cypress-cucumber-preprocessor:test-step-started, cypress-cucumber-preprocessor:test-step-finished, cypress-cucumber-preprocessor:test-run-hook-started, cypress-cucumber-preprocessor:test-run-hook-finished, cypress-cucumber-preprocessor:test-case-finished, cypress-cucumber-preprocessor:create-string-attachment, cypress-cucumber-preprocessor:frontend-tracking-error, cypress-cucumber-preprocessor:suggestion, log\n\nFix this in your setupNodeEvents method here:\nC:\\Users\\shivprasad\\OneDrive\\Desktop\\Notes\\Cypress\\CypressFramework\\cypress.config.js\n\nhttps://on.cypress.io/api/task\n    at <unknown> (http://localhost:65026/__cypress/runner/cypress_runner.js:138864:72)\n    at tryCatcher (http://localhost:65026/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (http://localhost:65026/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (http://localhost:65026/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (http://localhost:65026/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (http://localhost:65026/__cypress/runner/cypress_runner.js:1667:18)\n    at _drainQueueStep (http://localhost:65026/__cypress/runner/cypress_runner.js:2377:12)\n    at _drainQueue (http://localhost:65026/__cypress/runner/cypress_runner.js:2370:9)\n    at Async._drainQueues (http://localhost:65026/__cypress/runner/cypress_runner.js:2386:5)\n    at Async.drainQueues (http://localhost:65026/__cypress/runner/cypress_runner.js:2256:14)\nFrom Your Spec Code:\n    at Context.eval (http://localhost:65026/__cypress/tests?p=cypress\\e2e\\Tests\\RestfulBooker.js:39:9)\n    at getRet (http://localhost:65026/__cypress/runner/cypress_runner.js:122946:20)\n    at tryCatcher (http://localhost:65026/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (http://localhost:65026/__cypress/runner/cypress_runner.js:4285:29)\n    at Context.thenFn (http://localhost:65026/__cypress/runner/cypress_runner.js:122957:66)\n    at Context.then (http://localhost:65026/__cypress/runner/cypress_runner.js:123208:21)\n    at wrapped (http://localhost:65026/__cypress/runner/cypress_runner.js:146489:19)",
+                "diff": null
+              },
+              "uuid": "c530eb1a-b5c2-4cf7-bda1-08437237d6ab",
+              "parentUUID": "0e8270c5-5176-4494-9dab-37b31a668d58",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "c530eb1a-b5c2-4cf7-bda1-08437237d6ab"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 506,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

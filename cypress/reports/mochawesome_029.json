@@ -1,0 +1,109 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-06-10T13:36:33.689Z",
+    "end": "2026-06-10T13:36:35.583Z",
+    "duration": 1894,
+    "testsRegistered": 1,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "1040e40e-f3ff-4bfd-afff-fcdc62013688",
+      "title": "",
+      "fullFile": "cypress\\e2e\\Tests\\MockResponseIntercept.js",
+      "file": "cypress\\e2e\\Tests\\MockResponseIntercept.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "94cf4bc7-ade8-4879-a4f6-dd93c2a1fc94",
+          "title": "mock api test",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "intercept test1",
+              "fullTitle": "mock api test intercept test1",
+              "timedOut": null,
+              "duration": 474,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.visit(\"https://rahulshettyacademy.com/Library/GetBook.php?AuthorName=shetty\");\ncy.intercept(\n  {\n    method: \"GET\",\n    url: \"https://rahulshettyacademy.com/Library/GetBook.php?AuthorName=shetty\"\n  },\n  {\n    statusCode: 200,\n    body: [\n      {\n        \"book_name\": \"Rest Assured\",\n        \"isbn\": \"RSU\",\n        \"aisle\": \"2301\"\n      }\n    ]\n  }\n).as(\"bookingretrivals\");\ncy.get('button[class=\"btn btn-primary\"]').click();\ncy.wait(\"@bookingretrivals\");\ncy.wait(5e3);",
+              "err": {
+                "message": "CypressError: `cy.visit()` failed trying to load:\n\nhttps://rahulshettyacademy.com/Library/GetBook.php?AuthorName=shetty\n\nThe `content-type` of the response we received from your web server was:\n\n  > `application/json`\n\nThis was considered a failure because responses must have `content-type: 'text/html'`\n\nHowever, you can likely use `cy.request()` instead of `cy.visit()`.\n\n`cy.request()` will automatically get and set cookies and enable you to parse responses.",
+                "estack": "CypressError: `cy.visit()` failed trying to load:\n\nhttps://rahulshettyacademy.com/Library/GetBook.php?AuthorName=shetty\n\nThe `content-type` of the response we received from your web server was:\n\n  > `application/json`\n\nThis was considered a failure because responses must have `content-type: 'text/html'`\n\nHowever, you can likely use `cy.request()` instead of `cy.visit()`.\n\n`cy.request()` will automatically get and set cookies and enable you to parse responses.\n    at <unknown> (http://localhost:52010/__cypress/runner/cypress_runner.js:135298:76)\n    at visitFailedByErr (http://localhost:52010/__cypress/runner/cypress_runner.js:134888:12)\n    at <unknown> (http://localhost:52010/__cypress/runner/cypress_runner.js:135281:13)\n    at tryCatcher (http://localhost:52010/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise._settlePromiseFromHandler (http://localhost:52010/__cypress/runner/cypress_runner.js:1489:31)\n    at Promise._settlePromise (http://localhost:52010/__cypress/runner/cypress_runner.js:1546:18)\n    at Promise._settlePromise0 (http://localhost:52010/__cypress/runner/cypress_runner.js:1591:10)\n    at Promise._settlePromises (http://localhost:52010/__cypress/runner/cypress_runner.js:1667:18)\n    at _drainQueueStep (http://localhost:52010/__cypress/runner/cypress_runner.js:2377:12)\n    at _drainQueue (http://localhost:52010/__cypress/runner/cypress_runner.js:2370:9)\n    at Async._drainQueues (http://localhost:52010/__cypress/runner/cypress_runner.js:2386:5)\n    at Async.drainQueues (http://localhost:52010/__cypress/runner/cypress_runner.js:2256:14)\nFrom Your Spec Code:\n    at Context.eval (http://localhost:52010/__cypress/tests?p=cypress\\e2e\\Tests\\MockResponseIntercept.js:5:10)",
+                "diff": null
+              },
+              "uuid": "42866389-07a6-4e2a-ad5e-0781d95e1f05",
+              "parentUUID": "94cf4bc7-ade8-4879-a4f6-dd93c2a1fc94",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "42866389-07a6-4e2a-ad5e-0781d95e1f05"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 474,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

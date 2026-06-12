@@ -1,0 +1,109 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 0,
+    "pending": 0,
+    "failures": 1,
+    "start": "2026-06-10T13:16:18.547Z",
+    "end": "2026-06-10T13:16:21.971Z",
+    "duration": 3424,
+    "testsRegistered": 1,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "ee0d93b3-f5a8-4f5d-a7ba-bcf579938d1d",
+      "title": "",
+      "fullFile": "cypress\\e2e\\Tests\\RestfulBooker.js",
+      "file": "cypress\\e2e\\Tests\\RestfulBooker.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "d1d048a4-5cfb-416c-86ee-52eb865db899",
+          "title": "restful booker test",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "create booking",
+              "fullTitle": "restful booker test create booking",
+              "timedOut": null,
+              "duration": 520,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "cy.request({\n  method: \"POST\",\n  url: \"https://restful-booker.herokuapp.com/booking\",\n  headers: {\n    Cookie: `token=${token}`,\n    ContentType: \"application/json\"\n  },\n  body: {\n    firstname: \"John\",\n    lastname: \"Doe\",\n    totalprice: 100,\n    depositpaid: true,\n    bookingdates: {\n      checkin: \"2026-06-10\",\n      checkout: \"2026-06-15\"\n    },\n    additionalneeds: \"Breakfast\"\n  }\n}).then((response) => {\n  expect(response.status).to.eq(200);\n  const bookingid = response.body.bookingid;\n  cy.task(\"log\", \"pretty response body -> \" + JSON.stringify(response.body));\n  cy.task(\"log\", \"Booking id -> \" + bookingid);\n  expect(response.body).to.have.all.keys(\n    \"bookingid\",\n    \"booking\"\n  );\n  expect(response.body.booking).to.have.all.keys(\n    \"firstname\",\n    \"lastname\",\n    \"totalprice\",\n    \"depositpaid\",\n    \"bookingdates\",\n    \"additionalneeds\"\n  );\n  expect(response.body.booking.bookingdates).to.have.all.keys(\n    \"checkin\",\n    \"checkout\"\n  );\n  expect(response.body.bookingid).to.be.a(\"number\");\n  expect(response.body.booking.firstname).to.be.a(\"string\");\n  expect(response.body.booking.lastname).to.be.a(\"string\");\n  expect(response.body.booking.totalprice).to.be.a(\"number\");\n  expect(response.body.booking.depositpaid).to.be.a(\"boolean\");\n  expect(response.body.booking.bookingdates.checkin).to.be.a(\"string\");\n  expect(response.body.booking.bookingdates.checkout).to.be.a(\"string\");\n  const Ajv = require_ajv();\n  const bookingschema = require_bookingschema();\n  const ajv = new Ajv();\n  const valid = ajv.validate(\n    bookingschema,\n    response.body\n  );\n  expect(valid).to.be.true;\n});",
+              "err": {
+                "message": "AssertionError: expected false to be true",
+                "estack": "AssertionError: expected false to be true\n    at Object.proxyGetter [as get] (http://localhost:49254/__cypress/runner/cypress_runner.js:81302:22)\n    at Context.eval (http://localhost:49254/__cypress/tests?p=cypress\\e2e\\Tests\\RestfulBooker.js:6640:28)\n    at getRet (http://localhost:49254/__cypress/runner/cypress_runner.js:122946:20)\n    at tryCatcher (http://localhost:49254/__cypress/runner/cypress_runner.js:1777:23)\n    at Promise.attempt.Promise.try (http://localhost:49254/__cypress/runner/cypress_runner.js:4285:29)",
+                "diff": null
+              },
+              "uuid": "360bc7da-7ea7-4e13-a5cd-6efb1386f670",
+              "parentUUID": "d1d048a4-5cfb-416c-86ee-52eb865db899",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "360bc7da-7ea7-4e13-a5cd-6efb1386f670"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 520,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

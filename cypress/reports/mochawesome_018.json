@@ -1,0 +1,105 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-06-10T13:09:06.602Z",
+    "end": "2026-06-10T13:09:08.695Z",
+    "duration": 2093,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "21412303-d153-4eac-9269-991a991db556",
+      "title": "",
+      "fullFile": "cypress\\e2e\\Tests\\RestfulBooker.js",
+      "file": "cypress\\e2e\\Tests\\RestfulBooker.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "adf0be53-d892-4d3d-bef0-27dafc1a39e8",
+          "title": "restful booker test",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "create booking",
+              "fullTitle": "restful booker test create booking",
+              "timedOut": null,
+              "duration": 2038,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.request({\n  method: \"POST\",\n  url: \"https://restful-booker.herokuapp.com/booking\",\n  headers: {\n    Cookie: `token=${token}`,\n    ContentType: \"application/json\"\n  },\n  body: {\n    firstname: \"John\",\n    lastname: \"Doe\",\n    totalprice: 100,\n    depositpaid: true,\n    bookingdates: {\n      checkin: \"2026-06-10\",\n      checkout: \"2026-06-15\"\n    },\n    additionalneeds: \"Breakfast\"\n  }\n}).then((response) => {\n  expect(response.status).to.eq(200);\n  const bookingid = response.body.bookingid;\n  cy.task(\"log\", \"pretty response body -> \" + JSON.stringify(response.body));\n  cy.task(\"log\", \"Booking id -> \" + bookingid);\n  expect(response.body).to.have.all.keys(\n    \"bookingid\",\n    \"booking\"\n  );\n  expect(response.body.booking).to.have.all.keys(\n    \"firstname\",\n    \"lastname\",\n    \"totalprice\",\n    \"depositpaid\",\n    \"bookingdates\",\n    \"additionalneeds\"\n  );\n  expect(response.body.booking.bookingdates).to.have.all.keys(\n    \"checkin\",\n    \"checkout\"\n  );\n  expect(response.body.bookingid).to.be.a(\"number\");\n  expect(response.body.booking.firstname).to.be.a(\"string\");\n  expect(response.body.booking.lastname).to.be.a(\"string\");\n  expect(response.body.booking.totalprice).to.be.a(\"number\");\n  expect(response.body.booking.depositpaid).to.be.a(\"boolean\");\n  expect(response.body.booking.bookingdates.checkin).to.be.a(\"string\");\n  expect(response.body.booking.bookingdates.checkout).to.be.a(\"string\");\n});",
+              "err": {},
+              "uuid": "6acff852-165c-4f4c-a8c4-8220958174a8",
+              "parentUUID": "adf0be53-d892-4d3d-bef0-27dafc1a39e8",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "6acff852-165c-4f4c-a8c4-8220958174a8"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 2038,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

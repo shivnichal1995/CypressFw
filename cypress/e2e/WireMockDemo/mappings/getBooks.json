@@ -1,0 +1,19 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "/books"
+  },
+  "response": {
+    "status": 200,
+    "headers": {
+      "Content-Type": "application/json"
+    },
+    "jsonBody": [
+      {
+        "book_name": "Rest Assured",
+        "isbn": "RSU",
+        "aisle": "2301"
+      }
+    ]
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 1,
+    "passes": 1,
+    "pending": 0,
+    "failures": 0,
+    "start": "2026-06-10T14:04:09.082Z",
+    "end": "2026-06-10T14:04:09.197Z",
+    "duration": 115,
+    "testsRegistered": 1,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "ea8322ea-38d9-4999-9aaa-edcf4617ffda",
+      "title": "",
+      "fullFile": "cypress\\e2e\\Tests\\MockApi.js",
+      "file": "cypress\\e2e\\Tests\\MockApi.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "0e9a2b4d-2e38-402e-9555-4d2a3999b291",
+          "title": "WireMock API Test",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Get mocked books",
+              "fullTitle": "WireMock API Test Get mocked books",
+              "timedOut": null,
+              "duration": 99,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "cy.request({\n  method: \"GET\",\n  url: \"http://localhost:8080/books\"\n}).then((response) => {\n  cy.task(\"log\", \"response -> \" + JSON.stringify(response.body));\n  expect(response.status).to.eq(200);\n  expect(response.body[0].book_name).to.eq(\"Rest Assured\");\n  expect(response.body[0].isbn).to.eq(\"RSU\");\n});",
+              "err": {},
+              "uuid": "28ff0382-374f-49dc-a227-f600ccd60b39",
+              "parentUUID": "0e9a2b4d-2e38-402e-9555-4d2a3999b291",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "28ff0382-374f-49dc-a227-f600ccd60b39"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 99,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": false,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.4"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": false,
+        "json": true
+      },
+      "version": "6.3.2"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "name": "cypressframework",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "devDependencies": {
+    "@badeball/cypress-cucumber-preprocessor": "^24.0.1",
+    "ajv": "^8.20.0",
+    "cypress": "^15.16.0",
+    "cypress-iframe": "^1.0.1",
+    "mochawesome": "^7.1.4",
+    "mochawesome-merge": "^5.1.1",
+    "mochawesome-report-generator": "^6.3.2",
+    "mysql2": "^3.22.5"
+  },
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "test:headed": "cypress run --headed --browser electron --spec cypress/e2e/Test1.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@bahmutov/cypress-esbuild-preprocessor": "^2.2.8",
+    "convert-excel-to-json": "^1.7.0",
+    "csvtojson": "^2.0.14",
+    "esbuild": "^0.28.0",
+    "xlsx": "^0.18.5"
+  }
+}
